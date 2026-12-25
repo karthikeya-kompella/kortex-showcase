@@ -67,12 +67,12 @@ Install it from the browser, on Android and iPhone. Notifications arrive when KO
 - **n8n automations:** describe a routine, and get a workflow file to import into n8n.
 - **Your own AI account:** OpenAI, Google Gemini, Anthropic or OpenRouter. You pay the provider directly.
 - **One account, many companies:** for accountants, freelancers and owners with two businesses.
-- **Direct messages:** only the two people in it can open them. The company's owner can't.
+- **Direct messages:** only the two people in the chat can open them. The company's owner can't.
 
 ## How it's built
 
 ```mermaid
-flowchart LR
+flowchart TB
     U([Browser or phone]) -->|HTTPS, WebSocket| C[Caddy]
     C --> W[React app]
     C --> A[FastAPI]
