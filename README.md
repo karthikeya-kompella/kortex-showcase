@@ -6,7 +6,7 @@ KORTEX is a workspace for companies. Your team talks in channels, and each chann
 
 **[Open KORTEX](https://kortex.knetra.live)** &nbsp;|&nbsp; **[Read the docs](https://kortex.knetra.live/docs)** &nbsp;|&nbsp; **[Download the video](media/kortex-demo.mp4)**
 
-https://github.com/user-attachments/assets/1617fa06-501f-4732-b7ba-052cea96ce9e
+https://github.com/user-attachments/assets/0d51d137-63d1-4c94-8d7d-f6fa3deffb7d
 
 *One minute. It shows the real app with a sample company. The AI's answers were prepared for the recording.*
 
