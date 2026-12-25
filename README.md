@@ -134,6 +134,6 @@ This is the public home of KORTEX: what it is, how it looks and how it works. Th
 
 Want to try it with your team, or have a question? [Create a workspace](https://kortex.knetra.live) or [open an issue](../../issues).
 
-Built by [Karthikeya](https://github.com/karthikeya-kompella). A [KNETRA](https://knetra.live) product.
+Built by [Kartikeya](https://github.com/karthikeya-kompella). A [KNETRA](https://knetra.live) product.
 
 © 2026 KNETRA. All rights reserved.
