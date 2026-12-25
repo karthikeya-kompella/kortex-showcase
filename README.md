@@ -4,11 +4,11 @@
 
 KORTEX is a workspace for companies. Your team talks in channels, and each channel has AI agents that know its files. They answer questions and show the source, turn a conversation into tasks, and write the daily report. They only draft. A person always decides.
 
-**[Open KORTEX](https://kortex.knetra.live)** &nbsp;|&nbsp; **[Read the docs](https://kortex.knetra.live/docs)** &nbsp;|&nbsp; **[Watch the full video](media/kortex-demo.mp4)**
+**[Open KORTEX](https://kortex.knetra.live)** &nbsp;|&nbsp; **[Read the docs](https://kortex.knetra.live/docs)** &nbsp;|&nbsp; **[Download the video](media/kortex-demo.mp4)**
 
-[![KORTEX demo: a team chats, asks an agent, gets an answer with its source, and approves a task plan](media/kortex-demo.gif)](media/kortex-demo.mp4)
+https://github.com/user-attachments/assets/1617fa06-501f-4732-b7ba-052cea96ce9e
 
-*A preview at double speed. Click it for the full video (1 minute). It shows the real app with a sample company. The AI's answers were prepared for the recording.*
+*One minute. It shows the real app with a sample company. The AI's answers were prepared for the recording.*
 
 ## Why KORTEX?
 
